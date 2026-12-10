@@ -1,9 +1,9 @@
 // Practice engine shared by modules, exams, the playbook and memorize-quiz; also the Practice index (#/practice).
-import { HUB } from '../hub.js?v=21dd173edc';
-import { h, md, mdInline, figureEl, plain, fmtTime, fill, put } from '../lib/render.js?v=21dd173edc';
-import * as store from '../lib/store.js?v=21dd173edc';
-import { setChatContext } from '../lib/chat.js?v=21dd173edc';
-import { lectureLabel, modLabel } from './module.js?v=21dd173edc';
+import { HUB } from '../hub.js?v=5c36ae5d67';
+import { h, md, mdInline, figureEl, plain, fmtTime, fill, put } from '../lib/render.js?v=5c36ae5d67';
+import * as store from '../lib/store.js?v=5c36ae5d67';
+import { setChatContext } from '../lib/chat.js?v=5c36ae5d67';
+import { lectureLabel, modLabel } from './module.js?v=5c36ae5d67';
 
 export const GSI_LEVEL = { 3: 'Exam question', 2: 'Emphasized', 1: 'Covered' };
 export const DIFF = { 1: 'Recall', 2: 'Apply', 3: 'Exam-hard' };
