@@ -1,6 +1,6 @@
 :root {
   /* Design tokens: see site/DESIGN.md. Hairlines, 3px radius, no shadows, one accent, ochre only for the priority-source marker. */
-  --bg: #eceef1; --surface: #ffffff; --surface-2: #f3f4f5; --text: #1c1f24; --muted: #5f6672; --border: #e1e3e7; --border-strong: #c9cdd2;
+  --bg: #f8f8f6; --surface: #ffffff; --surface-2: #f3f4f5; --text: #1c1f24; --muted: #5f6672; --border: #e1e3e7; --border-strong: #c9cdd2;
   --accent: #2f4f7f; --accent-ink: #ffffff; --accent-soft: #edf2f8; --btn-fill: #2f4f7f; --btn-ink: #ffffff;
   --good: #2e7d4f; --good-soft: #eef6f1; --bad: #b3432f; --bad-soft: #faefec; --warn: #8a6a1e; --warn-soft: #f8f3e6;
   --gsi: #84611c; --gsi-soft: #faf4e6; --gsi-line: #c9a15a; --gsi-ink: #ffffff;
