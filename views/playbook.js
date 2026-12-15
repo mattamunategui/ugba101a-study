@@ -1,9 +1,9 @@
 // Efficiencymaxxing: per-module exam playbook (question types + fastest method), launches practice per play.
-import { HUB } from '../hub.js?v=81447994fe';
-import { h, md, mdInline, figureEl, fill, put } from '../lib/render.js?v=81447994fe';
-import * as store from '../lib/store.js?v=81447994fe';
-import { mountEngine } from './practice.js?v=81447994fe';
-import { focusTopics } from './focus.js?v=81447994fe';
+import { HUB } from '../hub.js?v=06c056e3ae';
+import { h, md, mdInline, figureEl, fill, put } from '../lib/render.js?v=06c056e3ae';
+import * as store from '../lib/store.js?v=06c056e3ae';
+import { mountEngine } from './practice.js?v=06c056e3ae';
+import { focusTopics } from './focus.js?v=06c056e3ae';
 
 const LIKE = { 3: 'Very likely', 2: 'Likely', 1: 'Possible' };
 const doneSet = () => new Set(store.get('maxdone', []) || []);

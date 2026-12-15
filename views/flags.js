@@ -1,10 +1,10 @@
 // "On the exam": what the prof said will be on the exam (course.json → parts[].examFlags), newest first.
 // #/flags · #/flags/<id>/practice · #/flags/<id>/cards
-import { HUB } from '../hub.js?v=81447994fe';
-import { h, md, put } from '../lib/render.js?v=81447994fe';
-import * as store from '../lib/store.js?v=81447994fe';
-import { mountEngine } from './practice.js?v=81447994fe';
-import { flash } from './memorize.js?v=81447994fe';
+import { HUB } from '../hub.js?v=06c056e3ae';
+import { h, md, put } from '../lib/render.js?v=06c056e3ae';
+import * as store from '../lib/store.js?v=06c056e3ae';
+import { mountEngine } from './practice.js?v=06c056e3ae';
+import { flash } from './memorize.js?v=06c056e3ae';
 
 export function render(ctx) {
   const part = store.currentPart(ctx.course);
