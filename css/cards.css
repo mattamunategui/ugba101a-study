@@ -27,3 +27,4 @@ a.mod-card:hover, a.tile:hover, .rlist > a:hover { border-color: var(--border-st
 .qn { color: var(--text); background: var(--surface); }
 .qn-cat { color: var(--text); }
 .q-meta { color: var(--text); }
+.opt-key { color: var(--text); }
