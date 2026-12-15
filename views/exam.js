@@ -1,7 +1,7 @@
-import { HUB } from '../hub.js?v=2de6712ef8';
-import { h, md, fill, put } from '../lib/render.js?v=2de6712ef8';
-import * as store from '../lib/store.js?v=2de6712ef8';
-import { mountEngine } from './practice.js?v=2de6712ef8';
+import { HUB } from '../hub.js?v=81447994fe';
+import { h, md, fill, put } from '../lib/render.js?v=81447994fe';
+import * as store from '../lib/store.js?v=81447994fe';
+import { mountEngine } from './practice.js?v=81447994fe';
 
 function examItems(ctx, exam) {
   const out = [];
