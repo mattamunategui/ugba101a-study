@@ -1,0 +1,23 @@
+/* Cards on a gray backdrop. Loaded last so it wins over the per-view files. Tokens (--card-*) live in ../styles.css. */
+/* cards: every page-level block is a white rounded tile on the gray backdrop */
+.mod-head, .sec, .toc-box, .card-box, .summary, .exam, .quick, .mod-card, .tile, .rlist > li, .rlist > a, .qcard, .gcard, .max-must, .max-play, .flag, .topic, .empty, .confirm-box, .catpanel, .focus-about, .timed-bar, .boxes {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--card-r); box-shadow: var(--card-shadow);
+}
+.mod-head, .sec, .card-box, .summary, .exam, .quick, .mod-card, .tile, .rlist > li, .rlist > a, .qcard, .empty, .focus-about, .boxes { padding: var(--card-pad); }
+.toc-box { padding: 16px; }
+.cards, .tiles, .rlist, .topic-list { display: grid; gap: var(--card-gap); border-top: 0; margin-left: 0; margin-right: 0; }
+.cards, .tiles, .rlist, .topic-list, .cgrid, .max-plays { margin-top: 12px; }
+.mod-card, .tile, .rlist > li, .rlist > a { border-bottom: 1px solid var(--border); }
+a.mod-card:hover, a.tile:hover, .rlist > a:hover { border-color: var(--border-strong); }
+.mod-head, .sec, .card-box, .exam, .summary { margin: 0 0 var(--card-gap); }
+.quick { margin: var(--card-gap) 0; }
+.timed-bar, .catpanel, .boxes, .confirm-box { padding: 10px 14px; }
+.topic { border-left-width: 1px; }
+.topic.lv3 { border-left: 3px solid var(--gsi-line); } .topic.lv2 { border-left: 3px solid var(--border-strong); }
+@media (max-width: 520px) {
+  :root { --card-pad: 16px; --card-gap: 12px; --card-r: 12px; }
+  .wrap { padding-left: 10px; padding-right: 10px; }
+}
+@media print { body { background: #fff; } .mod-head, .sec, .toc-box, .card-box { box-shadow: none; border: 0; } }
+
+.flag { border-left: 3px solid var(--accent); }

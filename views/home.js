@@ -1,6 +1,6 @@
-import { h, mdInline, fill, put } from '../lib/render.js?v=5c36ae5d67';
-import * as store from '../lib/store.js?v=5c36ae5d67';
-import { modLabel, scoreText } from './module.js?v=5c36ae5d67';
+import { h, mdInline, fill, put } from '../lib/render.js?v=2de6712ef8';
+import * as store from '../lib/store.js?v=2de6712ef8';
+import { modLabel, scoreText } from './module.js?v=2de6712ef8';
 
 const fmtDate = (iso) => new Date(iso).toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
 
